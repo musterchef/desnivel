@@ -21,6 +21,7 @@
 
 ## Principi di sistema e banchi di prova
 - Desnivel è un motore di musica generativa multivoce agnostico basato su GPX. Gli strumenti e le prove in Ableton Live (es. Snake e generatore del basso) sono banchi di prova per l'ascolto e il dialogo polifonico; non definiscono il sistema.
+- Le formazioni di prova non definiscono l'organico del sistema: una sessione può usare un numero variabile di voci e combinazioni di ruoli, senza strumenti o ruoli obbligatori.
 
 ## Documentazione
 - Scrivere nella lingua richiesta, in modo chiaro, conciso, oggettivo e comprensibile senza conversazioni precedenti.
