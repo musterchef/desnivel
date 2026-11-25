@@ -1,0 +1,148 @@
+{
+  "selection_mode": "manual",
+  "window_beats": 4,
+  "lead_beats": 2,
+  "timeline": {
+    "beats_per_km": 12,
+    "min_windows": 2,
+    "distance_exponent": 0.5
+  },
+  "direction": "../../presets/direzione-viaggio.json",
+  "transport_voice": "voice_7d779e34dd37",
+  "generators": {
+    "voice_7d779e34dd37": {
+      "type": "motif",
+      "degrees": [
+        0,
+        2,
+        4,
+        1,
+        3,
+        2,
+        1,
+        0
+      ],
+      "settings": {
+        "octave": 0,
+        "step_beats": 1.0,
+        "articulation": 0.8,
+        "velocity": 85,
+        "development": 0.0,
+        "activity": 0.75,
+        "phrase_windows": 4,
+        "seed": 0,
+        "groove_follow": 0.0
+      }
+    },
+    "voice_aad8f69a139b": {
+      "type": "responsive_line",
+      "settings": {
+        "lowest": 28,
+        "highest": 47,
+        "min_spacing": 1.0,
+        "articulation": 0.9,
+        "velocity_ratio": 0.9,
+        "strategy": "responsive",
+        "seed": 0,
+        "variation_period": 4,
+        "max_hold": 2.0,
+        "grid": 0.5,
+        "density": 0.8,
+        "syncopation": 0.25,
+        "rhythm_follow": 0.35,
+        "melody_follow": 0.25,
+        "mobility": 0.15,
+        "variation": 0.35,
+        "groove_follow": 0.0
+      }
+    },
+    "voice_ddf471ec6a4a": {
+      "type": "sustained_texture",
+      "degree": 0,
+      "settings": {
+        "octave": 0,
+        "velocity": 85,
+        "realization": "chord",
+        "step_beats": 1.0,
+        "articulation": 0.9,
+        "follow_source": 0,
+        "support_source": 1
+      }
+    },
+    "voice_7d25299422c6": {
+      "type": "percussion_phrase",
+      "material": "spaced_impacts",
+      "standard_material": "regular_pulse_eighths",
+      "settings": {
+        "style": "none",
+        "transition_beats": 16.0,
+        "variation": 0.7,
+        "displacement_beats": 0.25,
+        "velocity_ratio": 0.85,
+        "gate_beats": 0.1,
+        "seed": 7,
+        "support_tolerance_beats": 0.5,
+        "answer_clearance_beats": 0.25
+      },
+      "interaction": {
+        "support_source": "voice_7d779e34dd37",
+        "answer_source": "voice_7d779e34dd37"
+      }
+    }
+  },
+  "voices": {
+    "voice_7d779e34dd37": {
+      "name": "synth",
+      "generator": "voice_7d779e34dd37",
+      "destination": "voice_7d779e34dd37"
+    },
+    "voice_aad8f69a139b": {
+      "name": "bass",
+      "generator": "voice_aad8f69a139b",
+      "destination": "voice_aad8f69a139b",
+      "dependencies": [
+        "voice_7d779e34dd37"
+      ]
+    },
+    "voice_ddf471ec6a4a": {
+      "name": "lead armony",
+      "generator": "voice_ddf471ec6a4a",
+      "destination": "voice_ddf471ec6a4a",
+      "dependencies": [
+        "voice_7d779e34dd37"
+      ]
+    },
+    "voice_7d25299422c6": {
+      "name": "5-Melt Kit",
+      "generator": "voice_7d25299422c6",
+      "destination": "voice_7d25299422c6",
+      "dependencies": [
+        "voice_7d779e34dd37"
+      ]
+    }
+  },
+  "arrangement": {
+    "voice_7d779e34dd37": {
+      "role": "melody"
+    },
+    "voice_aad8f69a139b": {
+      "role": "bass_line"
+    },
+    "voice_ddf471ec6a4a": {
+      "role": "harmony"
+    },
+    "voice_7d25299422c6": {
+      "role": "rhythm"
+    }
+  },
+  "live_bindings": {
+    "voice_7d779e34dd37": "endpoint_1793972637390_688736584",
+    "voice_aad8f69a139b": "endpoint_1793972637384_985520580",
+    "voice_ddf471ec6a4a": "endpoint_1793972637383_48866180",
+    "voice_7d25299422c6": "endpoint_1794708121811_68868421"
+  },
+  "journey": {
+    "track": "../percorso/Pedalata_pomeridiana.fit",
+    "infer_fit_pauses": true
+  }
+}
