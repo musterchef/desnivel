@@ -34,4 +34,5 @@
 - Applicare l'intento e il principio generale della richiesta senza estenderne lo scopo o riprogettare il sistema.
 - Fare modifiche concrete e verificabili; riportare sinteticamente modifiche ed esito dei controlli.
 - Leggere soltanto file e porzioni necessari alla decisione corrente; evitare output estesi e verifiche esplorative non richieste.
-- Non eseguire test di propria iniziativa: indicare il comando mirato da eseguire con `tools/verifica.sh [argomenti pytest]` e attendere che l'utente comunichi l'esito. La suite può essere eseguita dall'assistente solo su richiesta esplicita dell'utente.
+- Ridurre i consumi senza rallentare la correzione: l'utente esegue con `tools/verifica.sh [argomenti pytest]` un test mirato quando serve confermare una modifica già chiara; incolla l'esito finale e, in caso di fallimento, il frammento pertinente dello stack trace.
+- L'assistente esegue test solo su richiesta esplicita dell'utente o quando una verifica richiede iterazione diagnostica, riproduzione o indagine tra più componenti. Se ritiene più rapido e affidabile prendere in mano la verifica, può chiedere all'utente il permesso invece di proseguire con domande successive. Evitare domande evitabili e chiedere solo i dati necessari a procedere.
