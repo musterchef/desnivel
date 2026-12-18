@@ -35,5 +35,6 @@
 - Applicare l'intento e il principio generale della richiesta senza estenderne lo scopo o riprogettare il sistema.
 - Fare modifiche concrete e verificabili; riportare sinteticamente modifiche ed esito dei controlli.
 - Leggere soltanto file e porzioni necessari alla decisione corrente; evitare output estesi e verifiche esplorative non richieste.
-- Ridurre i consumi senza rallentare la correzione: l'utente esegue con `tools/verifica.sh [argomenti pytest]` un test mirato quando serve confermare una modifica già chiara; incolla l'esito finale e, in caso di fallimento, il frammento pertinente dello stack trace.
-- L'assistente esegue test solo su richiesta esplicita dell'utente o quando una verifica richiede iterazione diagnostica, riproduzione o indagine tra più componenti. Se ritiene più rapido e affidabile prendere in mano la verifica, può chiedere all'utente il permesso invece di proseguire con domande successive. Evitare domande evitabili e chiedere solo i dati necessari a procedere.
+- Per modifiche alla sola prosa o formattazione della documentazione, controllare il diff. Per modifiche al comportamento, l'assistente esegue con `tools/verifica.sh [argomenti pytest]` il test più circoscritto che esercita il comportamento interessato.
+- Salvare l'output completo del test in un file temporaneo. Controllare il codice di uscita e leggere solo il riepilogo. In caso di errore, consultare il frammento pertinente del log prima di ripetere il test.
+- Ampliare la verifica quando la modifica interessa più componenti o l'esito del test mirato richiede ulteriori controlli. Coinvolgere l'utente quando servono il suo ambiente o il suo giudizio, come per l'ascolto in Ableton Live.
